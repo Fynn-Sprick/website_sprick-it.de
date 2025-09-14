@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /kontakt/
+Disallow: /termin/
+Disallow: /impressum/
+Disallow: /agb/
+Disallow: /datenschutz/
+
+Sitemap: https://nexora-it.eu/sitemap.xml
